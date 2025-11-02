@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+body {
+    min-height: 500vh;
+}
+
+.sign_up_button {
+    position: fixed;
+    right: 50px;
+    bottom: 50px;
+
+    padding: 20px;
+    background: rgb(182, 3, 3);
+    color: white;
+    border-radius: 24px;
+}
+
+.welcome {
+    position: relative;
+    height: 500px;
+    background: rgb(182, 0, 0);
+    padding: 20px;
+    border-radius: 24px;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+.welcome_image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    position: absolute;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.welcome_image_1 {
+    bottom: 50px;
+    left: 50px;
+}
+
+.welcome_image_2 {
+    bottom: 70px;
+    left: 100px;
+    z-index: 2;
+}
+
+.welcome_image_3 {
+    bottom: 90px;
+    left: 150px;
+}
+
+
+.tours {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 60px;
+    max-width: 1400px;
+    margin: 60px auto;
+}
+
+.tours_images {
+    flex: 1;
+}
+
+.tours_images img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin-bottom: 24px;
+    border-radius: 12px;
+}
+
+.tours_info {
+    flex: 1;
+    position: sticky;
+    top: 20px;
+    left: 3px;
+}
+h2{
+    background-color: rgb(182, 0, 0);
+    display: inline;
+    padding: 2px;
+    border-radius: 3px;
+}
